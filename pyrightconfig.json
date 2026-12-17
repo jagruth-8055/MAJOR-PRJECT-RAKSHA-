@@ -1,0 +1,25 @@
+{
+  "include": [
+    "tooling"
+  ],
+  "exclude": [
+    "**/__pycache__",
+    "build",
+    ".dart_tool",
+    ".temp_localappdata",
+    "android",
+    "ios",
+    "macos",
+    "windows"
+  ],
+  "extraPaths": [
+    "C:\\Users\\JAGRUTH\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages",
+    "C:\\Users\\JAGRUTH\\AppData\\Roaming\\Python\\Python313\\site-packages",
+    "tooling"
+  ],
+  "pythonVersion": "3.13",
+  "pythonPlatform": "Windows",
+  "typeCheckingMode": "off",
+  "reportMissingImports": "none",
+  "reportMissingModuleSource": "none"
+}

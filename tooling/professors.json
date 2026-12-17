@@ -1,0 +1,46 @@
+[
+  {
+    "id": "prof_1",
+    "name": "Dr. Ramesh Sharma",
+    "email": "ramesh.sharma@mcehassan.ac.in",
+    "department": "Computer Science & Engineering",
+    "assignedSection": "CSE A",
+    "assignedSubject": "Computer Networks (CS302)",
+    "isLoggedIn": true,
+    "lastLoginTime": "11:56:16 AM, Nov 6, 2026",
+    "isSessionActive": true
+  },
+  {
+    "id": "prof_2",
+    "name": "Prof. Sunita Patil",
+    "email": "sunita.patil@mcehassan.ac.in",
+    "department": "Computer Science & Engineering",
+    "assignedSection": "CSE B",
+    "assignedSubject": "Operating Systems (CS303)",
+    "isLoggedIn": true,
+    "lastLoginTime": "11:26:18 AM, Nov 6, 2026",
+    "isSessionActive": true
+  },
+  {
+    "id": "prof_3",
+    "name": "Dr. Anand Kumar",
+    "email": "anand.kumar@mcehassan.ac.in",
+    "department": "Computer Science & Engineering",
+    "assignedSection": "CSE C",
+    "assignedSubject": "Data Structures & Algorithms (CS301)",
+    "isLoggedIn": true,
+    "lastLoginTime": "11:33:13 AM, Nov 6, 2026",
+    "isSessionActive": true
+  },
+  {
+    "id": "prof_4",
+    "name": "Prof. Priya Nair",
+    "email": "priya.nair@mcehassan.ac.in",
+    "department": "Computer Science & Engineering",
+    "assignedSection": "ISE A",
+    "assignedSubject": "Artificial Intelligence (CS305)",
+    "isLoggedIn": false,
+    "lastLoginTime": null,
+    "isSessionActive": false
+  }
+]

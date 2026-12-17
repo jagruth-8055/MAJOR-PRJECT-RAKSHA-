@@ -1,0 +1,252 @@
+[
+  {
+    "id": "1793946376607",
+    "professorId": "prof_1",
+    "professorName": "Dr. Ramesh Sharma",
+    "section": "CSE A",
+    "subject": "Computer Networks (CS302)",
+    "loginTime": "11:56:16 AM, Nov 6, 2026",
+    "timestamp": "2026-11-06T06:26:16.604Z",
+    "status": "Active Session"
+  },
+  {
+    "id": "1793946080346",
+    "professorId": "prof_1",
+    "professorName": "Dr. Ramesh Sharma",
+    "section": "CSE A",
+    "subject": "Computer Networks (CS302)",
+    "loginTime": "11:51:20 AM, Nov 6, 2026",
+    "timestamp": "2026-11-06T06:21:20.343Z",
+    "status": "Active Session"
+  },
+  {
+    "id": "1793945856708",
+    "professorId": "prof_1",
+    "professorName": "Dr. Ramesh Sharma",
+    "section": "CSE A",
+    "subject": "Computer Networks (CS302)",
+    "loginTime": "11:47:36 AM, Nov 6, 2026",
+    "timestamp": "2026-11-06T06:17:36.706Z",
+    "status": "Active Session"
+  },
+  {
+    "id": "1793945715071",
+    "professorId": "prof_1",
+    "professorName": "Dr. Ramesh Sharma",
+    "section": "CSE A",
+    "subject": "Computer Networks (CS302)",
+    "loginTime": "11:45:15 AM, Nov 6, 2026",
+    "timestamp": "2026-11-06T06:15:15.042Z",
+    "status": "Active Session"
+  },
+  {
+    "id": "1793944993701",
+    "professorId": "prof_3",
+    "professorName": "Dr. Anand Kumar",
+    "section": "CSE C",
+    "subject": "Data Structures & Algorithms (CS301)",
+    "loginTime": "11:33:13 AM, Nov 6, 2026",
+    "timestamp": "2026-11-06T06:03:13.698Z",
+    "status": "Active Session"
+  },
+  {
+    "id": "1793944578718",
+    "professorId": "prof_2",
+    "professorName": "Prof. Sunita Patil",
+    "section": "CSE B",
+    "subject": "Operating Systems (CS303)",
+    "loginTime": "11:26:18 AM, Nov 6, 2026",
+    "timestamp": "2026-11-06T05:56:18.687Z",
+    "status": "Active Session"
+  },
+  {
+    "id": "1793941880212",
+    "professorId": "prof_1",
+    "professorName": "Dr. Ramesh Sharma",
+    "section": "CSE A",
+    "subject": "Computer Networks (CS302)",
+    "loginTime": "10:41:20 AM, Nov 6, 2026",
+    "timestamp": "2026-11-06T05:11:20.210Z",
+    "status": "Active Session"
+  },
+  {
+    "id": "1793941362986",
+    "professorId": "prof_1",
+    "professorName": "Dr. Ramesh Sharma",
+    "section": "CSE A",
+    "subject": "Computer Networks (CS302)",
+    "loginTime": "10:32:42 AM, Nov 6, 2026",
+    "timestamp": "2026-11-06T05:02:42.983Z",
+    "status": "Active Session"
+  },
+  {
+    "id": "1793902248592",
+    "professorId": "prof_1",
+    "professorName": "Dr. Ramesh Sharma",
+    "section": "CSE A",
+    "subject": "Computer Networks (CS302)",
+    "loginTime": "11:40:48 PM, Nov 5, 2026",
+    "timestamp": "2026-11-05T18:10:48.589Z",
+    "status": "Active Session"
+  },
+  {
+    "id": "1793901114701",
+    "professorId": "prof_1",
+    "professorName": "Dr. Ramesh Sharma",
+    "section": "CSE A",
+    "subject": "Computer Networks (CS302)",
+    "loginTime": "11:21:54 PM, Nov 5, 2026",
+    "timestamp": "2026-11-05T17:51:54.678Z",
+    "status": "Active Session"
+  },
+  {
+    "id": "1793900192462",
+    "professorId": "prof_1",
+    "professorName": "Dr. Ramesh Sharma",
+    "section": "CSE A",
+    "subject": "Computer Networks (CS302)",
+    "loginTime": "11:06:32 PM, Nov 5, 2026",
+    "timestamp": "2026-11-05T17:36:32.460Z",
+    "status": "Active Session"
+  },
+  {
+    "id": "1793874604856",
+    "professorId": "prof_1",
+    "professorName": "Dr. Ramesh Sharma",
+    "section": "CSE A",
+    "subject": "Computer Networks (CS302)",
+    "loginTime": "04:00:04 PM, Nov 5, 2026",
+    "timestamp": "2026-11-05T10:30:04.854Z",
+    "status": "Active Session"
+  },
+  {
+    "id": "1793873818933",
+    "professorId": "prof_1",
+    "professorName": "Dr. Ramesh Sharma",
+    "section": "CSE A",
+    "subject": "Computer Networks (CS302)",
+    "loginTime": "03:46:58 PM, Nov 5, 2026",
+    "timestamp": "2026-11-05T10:16:58.930Z",
+    "status": "Active Session"
+  },
+  {
+    "id": "1793873767147",
+    "professorId": "prof_1",
+    "professorName": "Dr. Ramesh Sharma",
+    "section": "CSE A",
+    "subject": "Computer Networks (CS302)",
+    "loginTime": "03:46:07 PM, Nov 5, 2026",
+    "timestamp": "2026-11-05T10:16:07.123Z",
+    "status": "Active Session"
+  },
+  {
+    "id": "1793860838100",
+    "professorId": "prof_1",
+    "professorName": "Dr. Ramesh Sharma",
+    "section": "CSE A",
+    "subject": "Computer Networks (CS302)",
+    "loginTime": "12:10:38 PM, Nov 5, 2026",
+    "timestamp": "2026-11-05T06:40:38.098Z",
+    "status": "Active Session"
+  },
+  {
+    "id": "1793860370881",
+    "professorId": "prof_1",
+    "professorName": "Dr. Ramesh Sharma",
+    "section": "CSE A",
+    "subject": "Computer Networks (CS302)",
+    "loginTime": "12:02:50 PM, Nov 5, 2026",
+    "timestamp": "2026-11-05T06:32:50.852Z",
+    "status": "Active Session"
+  },
+  {
+    "id": "1793850956820",
+    "professorId": "prof_1",
+    "professorName": "Dr. Ramesh Sharma",
+    "section": "CSE A",
+    "subject": "Computer Networks (CS302)",
+    "loginTime": "09:25:56 AM, Nov 5, 2026",
+    "timestamp": "2026-11-05T03:55:56.818Z",
+    "status": "Active Session"
+  },
+  {
+    "id": "1793850279480",
+    "professorId": "prof_1",
+    "professorName": "Dr. Ramesh Sharma",
+    "section": "CSE A",
+    "subject": "Computer Networks (CS302)",
+    "loginTime": "09:14:39 AM, Nov 5, 2026",
+    "timestamp": "2026-11-05T03:44:39.399Z",
+    "status": "Active Session"
+  },
+  {
+    "id": "1793816299139",
+    "professorId": "prof_1",
+    "professorName": "Dr. Ramesh Sharma",
+    "section": "CSE A",
+    "subject": "Computer Networks (CS302)",
+    "loginTime": "11:48:19 PM, Nov 4, 2026",
+    "timestamp": "2026-11-04T18:18:19.114Z",
+    "status": "Active Session"
+  },
+  {
+    "id": "1793814672896",
+    "professorId": "prof_1",
+    "professorName": "Dr. Ramesh Sharma",
+    "section": "CSE A",
+    "subject": "Computer Networks (CS302)",
+    "loginTime": "11:21:12 PM, Nov 4, 2026",
+    "timestamp": "2026-11-04T17:51:12.803Z",
+    "status": "Active Session"
+  },
+  {
+    "id": "1793814156696",
+    "professorId": "prof_1",
+    "professorName": "Dr. Ramesh Sharma",
+    "section": "CSE A",
+    "subject": "Computer Networks (CS302)",
+    "loginTime": "11:12:36 PM, Nov 4, 2026",
+    "timestamp": "2026-11-04T17:42:36.600Z",
+    "status": "Active Session"
+  },
+  {
+    "id": "1793805074993",
+    "professorId": "prof_1",
+    "professorName": "Dr. Ramesh Sharma",
+    "section": "CSE A",
+    "subject": "Computer Networks (CS302)",
+    "loginTime": "08:41:14 PM, Nov 4, 2026",
+    "timestamp": "2026-11-04T15:11:14.964Z",
+    "status": "Active Session"
+  },
+  {
+    "id": "1791474179509",
+    "professorId": "prof_1",
+    "professorName": "Dr. Ramesh Sharma",
+    "section": "CSE A",
+    "subject": "Computer Networks (CS302)",
+    "loginTime": "09:12:59 PM, Oct 8, 2026",
+    "timestamp": "2026-10-08T15:42:59.508Z",
+    "status": "Active Session"
+  },
+  {
+    "id": "1791473587124",
+    "professorId": "prof_2",
+    "professorName": "Prof. Sunita Patil",
+    "section": "CSE B",
+    "subject": "Operating Systems (CS303)",
+    "loginTime": "09:03:07 PM, Oct 8, 2026",
+    "timestamp": "2026-10-08T15:33:07.123Z",
+    "status": "Completed"
+  },
+  {
+    "id": "1791473396769",
+    "professorId": "prof_1",
+    "professorName": "Dr. Ramesh Sharma",
+    "section": "CSE A",
+    "subject": "Computer Networks (CS302)",
+    "loginTime": "08:59:56 PM, Oct 8, 2026",
+    "timestamp": "2026-10-08T15:29:56.749Z",
+    "status": "Completed"
+  }
+]

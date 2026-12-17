@@ -1,0 +1,119 @@
+[
+  {
+    "id": "tt_1",
+    "day": "Monday",
+    "time": "09:00 AM - 10:00 AM",
+    "section": "CSE A",
+    "subject": "Computer Networks (CS302)",
+    "professorName": "Dr. Ramesh Sharma",
+    "room": "Room CS-201"
+  },
+  {
+    "id": "tt_2",
+    "day": "Monday",
+    "time": "10:00 AM - 11:00 AM",
+    "section": "CSE A",
+    "subject": "Data Structures & Algorithms (CS301)",
+    "professorName": "Dr. Anand Kumar",
+    "room": "Room CS-201"
+  },
+  {
+    "id": "tt_3",
+    "day": "Monday",
+    "time": "11:15 AM - 12:15 PM",
+    "section": "CSE B",
+    "subject": "Operating Systems (CS303)",
+    "professorName": "Prof. Sunita Patil",
+    "room": "Room CS-202"
+  },
+  {
+    "id": "tt_4",
+    "day": "Monday",
+    "time": "02:00 PM - 04:00 PM",
+    "section": "CSE A",
+    "subject": "Networks Laboratory (CS302L)",
+    "professorName": "Dr. Ramesh Sharma",
+    "room": "Network Lab 2"
+  },
+  {
+    "id": "tt_5",
+    "day": "Tuesday",
+    "time": "09:00 AM - 10:00 AM",
+    "section": "CSE B",
+    "subject": "Operating Systems (CS303)",
+    "professorName": "Prof. Sunita Patil",
+    "room": "Room CS-202"
+  },
+  {
+    "id": "tt_6",
+    "day": "Tuesday",
+    "time": "10:00 AM - 11:00 AM",
+    "section": "CSE A",
+    "subject": "Computer Networks (CS302)",
+    "professorName": "Dr. Ramesh Sharma",
+    "room": "Room CS-201"
+  },
+  {
+    "id": "tt_7",
+    "day": "Tuesday",
+    "time": "11:15 AM - 12:15 PM",
+    "section": "ISE A",
+    "subject": "Artificial Intelligence (CS305)",
+    "professorName": "Prof. Priya Nair",
+    "room": "Room IS-104"
+  },
+  {
+    "id": "tt_8",
+    "day": "Wednesday",
+    "time": "09:00 AM - 10:00 AM",
+    "section": "CSE A",
+    "subject": "Computer Networks (CS302)",
+    "professorName": "Dr. Ramesh Sharma",
+    "room": "Room CS-201"
+  },
+  {
+    "id": "tt_9",
+    "day": "Wednesday",
+    "time": "10:00 AM - 11:00 AM",
+    "section": "CSE C",
+    "subject": "Data Structures & Algorithms (CS301)",
+    "professorName": "Dr. Anand Kumar",
+    "room": "Room CS-203"
+  },
+  {
+    "id": "tt_10",
+    "day": "Thursday",
+    "time": "09:00 AM - 10:00 AM",
+    "section": "CSE B",
+    "subject": "Operating Systems (CS303)",
+    "professorName": "Prof. Sunita Patil",
+    "room": "Room CS-202"
+  },
+  {
+    "id": "tt_11",
+    "day": "Thursday",
+    "time": "11:15 AM - 12:15 PM",
+    "section": "CSE A",
+    "subject": "Computer Networks (CS302)",
+    "professorName": "Dr. Ramesh Sharma",
+    "room": "Room CS-201"
+  },
+  {
+    "id": "tt_12",
+    "day": "Friday",
+    "time": "09:00 AM - 10:00 AM",
+    "section": "CSE A",
+    "subject": "Database Management Systems (CS304)",
+    "professorName": "Prof. Priya Nair",
+    "room": "Room CS-201"
+  },
+  {
+    "id": "tt_13",
+    "day": "Friday",
+    "time": "10:00 AM - 11:00 AM",
+    "section": "CSE A",
+    "subject": "Computer Networks (CS302)",
+    "professorName": "Dr. Ramesh Sharma",
+    "room": "Room CS-201"
+  }
+]
